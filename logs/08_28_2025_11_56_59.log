@@ -1,0 +1,2 @@
+[ 2025-08-28 11:56:59,883 ] root - DEBUG - This is a debug message.
+[ 2025-08-28 11:56:59,888 ] root - INFO - unsupported operand type(s) for +: 'int' and 'str'
